@@ -21,6 +21,6 @@
   },
   "dependencies": {
     "@chargemesh/ocpp": "workspace:*",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   }
 }
